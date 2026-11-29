@@ -1,0 +1,73 @@
+/* Lecture exercises follow the existing dark green OPTIMA LAB palette. */
+.practice-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px;align-items:start}
+.practice-grid>*{min-width:0}
+.practice-panel{min-width:0;padding:26px;border:1px solid var(--line,#29413d);border-radius:20px;background:linear-gradient(130deg,#18292b,#111c23)}
+.practice-panel h2,.practice-panel h3{font-family:var(--display,sans-serif);font-weight:600;letter-spacing:-.035em;margin:0 0 14px;line-height:1.2;font-size:clamp(1.35rem,2.2vw,1.8rem)}
+.practice-panel h4{font-size:1.05rem;margin:22px 0 12px;color:#e2f4e6}
+.practice-panel p,.practice-panel li,.practice-note{font-size:1rem;line-height:1.7;color:#b6cbc2;overflow-wrap:anywhere}
+.practice-panel p{margin:10px 0 18px}
+.practice-panel .eyebrow{margin-bottom:14px}
+.practice-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.practice-field{min-width:0;display:flex;flex-direction:column;gap:8px;font-size:1rem;color:#d6e8dc}
+.practice-field label,.practice-panel label{font-size:.9375rem;line-height:1.45;color:#c1d5cb}
+.practice-field input,.practice-field select,.practice-panel select,.practice-panel input[type=number]{font-family:var(--mono,monospace);font-size:1rem;color:#effce9;background:#0f1b20;border:1px solid #406057;border-radius:9px;padding:11px 12px;width:100%;max-width:100%;min-width:0;min-height:44px}
+.practice-panel select{appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8' viewBox='0 0 14 8'%3E%3Cpath d='m1 1 6 6 6-6' fill='none' stroke='%23c8fb7e' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
+.practice-panel input:focus-visible,.practice-panel select:focus-visible,.lab-picker select:focus-visible{outline:2px solid var(--acid,#c8fb7e);outline-offset:3px}
+.practice-panel input[aria-invalid=true]{border-color:#fa9c92}
+.practice-field small,.practice-note{font-size:.875rem;color:#a5beb5}
+.practice-actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.practice-actions .btn{min-height:44px;font-size:.9375rem;white-space:normal}
+.practice-result{min-width:0}
+.practice-result:empty{display:none}
+.practice-error{color:#ffd4cb;background:#3b2528;border:1px solid #8b504d;border-radius:12px;padding:14px 16px;font-size:1rem;line-height:1.6;margin:16px 0}
+.practice-error:empty,.practice-error[hidden]{display:none}
+.practice-summary{border-left:3px solid var(--acid,#c8fb7e);padding:17px 19px;margin:20px 0;border-radius:0 12px 12px 0;background:#10251f;color:#dff1de;overflow-wrap:anywhere}
+.practice-summary>strong{display:block;color:var(--acid,#c8fb7e);font-size:1.125rem}
+.practice-summary p{color:#d2e6d6;margin:7px 0 0!important}
+.practice-steps{padding-left:24px;margin:18px 0}
+.practice-steps li{font-size:1rem;line-height:1.75;margin:0 0 15px;padding-left:5px;color:#bed1c8}
+.practice-steps li::marker{color:var(--acid,#c8fb7e);font-weight:700}
+.practice-note{padding:12px 0}
+.practice-note strong{color:#e0f3df}
+.practice-table-wrap{width:100%;max-width:100%;overflow:auto;overscroll-behavior-x:contain;scrollbar-width:thin;margin:15px 0;border:1px solid #2c4840;border-radius:10px}
+.practice-table{border-collapse:collapse;width:100%;font-size:.9375rem;line-height:1.5;color:#d3e5dc}
+.practice-table th,.practice-table td{padding:11px 12px;border-bottom:1px solid #2a413b;text-align:right;vertical-align:middle;font-variant-numeric:tabular-nums}
+.practice-table th{font-size:.875rem;font-weight:600;color:#c2d8ca;background:#112321;white-space:nowrap}
+.practice-table td:first-child,.practice-table th:first-child{text-align:left}
+.practice-table tr:last-child td{border-bottom:0}
+.practice-table caption{padding:12px;text-align:left;font-size:.9375rem;color:#b9d2c5;background:#112321}
+.practice-table tr.practice-best,.practice-table .practice-best{background:#254632;color:#e0ffbf;font-weight:600}
+.practice-panel details{margin:18px 0;padding:14px;border:1px solid #36554a;border-radius:10px}
+.practice-panel summary{cursor:pointer;min-height:30px;font-size:1rem;font-weight:600;line-height:1.55;color:#d3eecb}
+.practice-panel details[open] summary{margin-bottom:14px}
+.practice-table input{min-width:66px!important;padding:8px!important}
+.practice-table .selected,.practice-table .best,.practice-table tr.is-optimal,.practice-table tr.is-pareto{background:#244131;color:#d9ffb6}
+.practice-panel svg,.practice-result svg{display:block;width:100%;max-width:100%;height:auto;margin:16px 0;overflow:visible}
+.practice-panel .formula-block{font-size:.9375rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.practice-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.practice-catalog-card{display:flex;flex-direction:column;align-items:flex-start;padding:24px;min-width:0;min-height:250px;border:1px solid #304a43;border-radius:18px;background:#142226;transition:background .2s,border-color .2s}
+.practice-catalog-card:hover,.practice-catalog-card:focus-visible{background:#1c302e;border-color:var(--acid,#c8fb7e)}
+.practice-catalog-card h3{font-size:1.4rem;font-family:var(--display,sans-serif);letter-spacing:-.03em;line-height:1.2;margin:18px 0 10px;color:#e5f4e5}
+.practice-catalog-card p{font-size:1rem;line-height:1.6;color:#adc7bb;margin:0 0 20px}
+.practice-card-action{margin-top:auto;font-size:.9375rem;color:var(--acid,#c8fb7e);font-weight:600}
+.lecture-worked-example{border-top:1px solid #36514a;margin-top:28px;padding-top:26px}
+.lecture-worked-example h3{margin-top:12px}
+.lecture-worked-example .practice-steps{font-size:1rem;padding-left:24px}
+.lecture-practice-top{padding:15px 17px;background:#16332b;border:1px solid #365d45;border-radius:13px;margin:18px 0 24px}
+.lecture-practice-top p{margin:0 0 12px!important;color:#d0e8d4!important}
+.lecture-practice-top .modal-actions{margin-top:0}
+.lesson-practice-badge{font-size:.8125rem;font-weight:600;color:#c8fb7e;margin:12px 0 15px;line-height:1.45}
+.legacy-walkthrough{margin-top:22px}
+.legacy-walkthrough .practice-table{min-width:330px}
+.lab-picker{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,1fr);gap:16px;align-items:center;margin-bottom:20px;padding:20px;border:1px solid #355247;border-radius:16px;background:#132821}
+.lab-picker label{font-size:1rem;color:#ddf1dc;font-weight:600}
+.lab-picker p{font-size:.9375rem;color:#adc5b7;margin:6px 0 0;line-height:1.55}
+.lab-picker select{width:100%;max-width:100%;min-width:0;min-height:48px;padding:12px 35px 12px 14px;font:500 1rem var(--font,sans-serif);color:#effae8;border:1px solid #53765a;border-radius:10px;appearance:none;background:#0d1d1a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='m1 1 6 6 6-6' fill='none' stroke='%23c8fb7e' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center}
+.tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;overflow:visible}
+.lab-tab{white-space:normal;min-width:0;padding:12px 9px;font-size:.875rem;line-height:1.35;text-align:center;min-height:62px}
+.lab-tab .number{font-size:.75rem;flex-shrink:0}
+.lecture-modal .modal-actions .btn{font-size:.9375rem}
+@media(max-width:1050px){.practice-catalog{grid-template-columns:repeat(2,minmax(0,1fr))}.tabbar{grid-template-columns:repeat(3,minmax(0,1fr))}.practice-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.practice-panel{padding:20px 16px;border-radius:16px}.practice-fields{gap:12px}.practice-catalog{grid-template-columns:1fr}.practice-catalog-card{min-height:0;padding:22px}.lab-picker{grid-template-columns:1fr;padding:16px}.lab-picker select{font-size:.9375rem}.tabbar{display:none}.practice-table th,.practice-table td{padding:10px 8px}.practice-actions .btn{flex:1 1 140px}.practice-summary{padding:15px}.practice-steps{padding-left:21px}.lecture-practice-top{padding:14px}.practice-panel h2,.practice-panel h3{font-size:1.5rem}}
+@media(max-width:380px){.practice-fields{grid-template-columns:1fr}.practice-panel{padding:18px 13px}.practice-panel p,.practice-steps li{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.practice-catalog-card{transition:none}}

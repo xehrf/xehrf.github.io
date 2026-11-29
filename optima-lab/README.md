@@ -1,11 +1,26 @@
-# OPTIMA LAB — Codex handoff
+# OPTIMA LAB — методы оптимизации
 
-**Project source:** [index.html](./index.html) — self-contained educational website.
+**Сайт:** https://xehrf.github.io/optima-lab/
 
-**Task:** [GitHub issue #41](https://github.com/xehrf/xehrf.github.io/issues/41).
+Статический учебный сайт: 14 материалов курса, исходные Word-файлы, примеры с пошаговыми решениями и 10 калькуляторов. Расчёты выполняются в браузере, без внешних библиотек и отправки введённых чисел на сервер.
 
-**Expected public URL:** https://xehrf.github.io/optima-lab/
+## Исходники
 
-Please review, test and polish the interactive site (home/lab/lectures/insights), verify the four mathematical modules with reference values from issue #41 and confirm or configure GitHub Pages publishing. Do **not** modify other directories. Submit tested fixes in this PR; report any deployment settings that require an owner's manual action. Before declaring success, verify the actual public URL.
+- `index.html` — страницы, первоначальные четыре калькулятора, каталог и встроенные Word-файлы.
+- `practice-core.js` — примеры по лекциям 9–15, ссылки и регистрация новых инструментов.
+- `practice-continuous.js` — чувствительность ЛП и квадратичное программирование.
+- `practice-discrete.js` — целочисленная задача и распределение ресурсов.
+- `practice-networks.js` — кратчайший путь и фронт Парето.
+- `practice.css` — адаптивное оформление практических заданий.
 
-Original source was uploaded to main as commit 190a578bf42e3bb653232f7994f438e55460ce5e.
+Для публикации нужно сохранять все эти файлы рядом. Изменения ограничены каталогом `optima-lab/`.
+
+## Проверка расчётов
+
+```sh
+node optima-lab/tests/practice.test.cjs
+```
+
+Контрольные ответы: чувствительность — 25,6; целочисленная задача — 40; распределение ресурсов — 19; квадратичная задача — 36,5; кратчайший путь — 20 км; выбор по Парето при риске до 6% — проект A.
+
+Калькуляторы используют указанные в интерфейсе модели и допустимые диапазоны ввода. Целочисленная модель решается точным перебором, квадратичная — сравнением стационарной точки и аналитических максимумов на границах. Сетевой калькулятор показывает алгоритм Дейкстры, а многокритериальный — выбор по Парето и ограничению риска.
